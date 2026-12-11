@@ -60,7 +60,6 @@ coefficients and results are rounded.
 
 ## Problem: scaling_laws (50 points)
 
-Not started. Confirm access to the training API before planning experiments.
-The 2025 handout specifies an experimental budget of 2e18 FLOPs and a target
-training budget of 1e19 FLOPs. If using a different training setup for self-study,
-document its version and budget explicitly.
+Status: skipped because Stanford training API access is unavailable.
+No replacement GPU experiments were run. The 5-point `chinchilla_isoflops`
+exercise above is complete; this 50-point section remains uncompleted.
